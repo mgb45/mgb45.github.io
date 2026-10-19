@@ -14,7 +14,6 @@ nav_order: 1
 <li>Haoyang Jiang (Postdoc)* - Human behaviour modelling.</li>
 <li>Tin Tran (Postdoc)* - Safe learning-based robot control.</li>
 <li>Unnati Nigam (PhD)* - Quasi-periodic Gaussian processes and applications<span class="il"> (IITB-Monash Research Academy)</span></li>
-<li>Lirui Guo (PhD)* - Psychological ownership and SAVs </li>
 <li>Grace Zhang (PhD) - Implicit radiance fields for vision science.</li>
 <li>Juyan Zhang (PhD) - Structured probabilistic neural models for control as inference</li>
 <li>Emmanuel Fashae (PhD)* - Proactive multimodal multitask human robot interaction</li>
@@ -24,7 +23,9 @@ nav_order: 1
 <li>David Gill (PhD)* - Generative texture models for vision science.</li>
 <li>Malak Sayour (PhD)* - Instruction generation to support vision-language navigation </li>
 <li>Jin Wong (Masters) - Dexterous manipulation in cluttered environments </li>  
-<li>Yuen Yee Mah (Phd) - Hierarchical robot skill learning by program induction </li>
+<li>Yuen Yee Mah (PhD) - Hierarchical robot skill learning by program induction </li>
+<li>Joey Tung (PhD) - Structured Latent Spaces for robot manipulation under uncertainty </li>
+<li>Leon Xie (PhD) - Physical interaction in collaborative settings </li>
 </ul>
 </li>
 </ul>
