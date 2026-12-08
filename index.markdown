@@ -14,7 +14,7 @@ These notes may turn into an online textbook that acts as a bridge between class
 </p>
 
 ## Join us
-<p>PhD students interested in working with me on probabilistic machine learning and inference for robotics (imitation, learning from demonstration, representation learning for robotics, learning-based robot control) should  <a href="https://www.monash.edu/graduate-research/study/apply"> <strong> follow this process to apply </strong></a>. My supervision load is typically quite full, but always open to discussing projects aligned with my research interests. </p>
+<p>PhD students interested in working with me on probabilistic machine learning and inference for robotics (imitation, learning from demonstration, representation learning for robotics, learning-based robot control) should  <a href="https://www.monash.edu/graduate-research/study/apply">  follow this process to apply </a>. My supervision load is typically quite full, but always open to discussing projects aligned with my research interests. </p>
 
 ## What I do
 
