@@ -7,10 +7,10 @@ title: "About"
 I am a <a href="https://research.monash.edu/en/persons/michael-burke-2">Senior Lecturer in Robotics and AI at Monash University</a> in Melbourne, Australia and an Honorary Fellow at the University of Edinburgh. Prior to this, I was a <a href="http://rad.inf.ed.ac.uk/">Research Associate at the Institute of Perception, Action and Behaviour at the University of Edinburgh</a>, which I joined after returning to academia in 2018, following about 7 years of industry R&D. Before this, I led Robotics and AI at the <a href="https://www.csir.co.za/mobile-intelligent-autonomous-systems-mias-laboratory">Mobile Intelligent Autonomous Systems group at the Council for Scientific and Industrial Research (CSIR)</a>, South Africa. I have a PhD in statistical signal processing from the University of Cambridge (2012-2016), a Masters of Science in electronic engineering from Stellenbosch University and a Bachelors in electronic engineering from the University of Pretoria.</p>
 <p>At Monash, I teach intelligent robotics (ECE4078) and computer vision (ECE4076) to undergraduate and masters students. I used to teach integrated design (ECE4191), where students designed and built robots to complete an annual challenge. I take on a service role in graduate student support, and play a role in policy development around AI in education. </p>
 
-## Online Textbook
-<p>I have started writing <a href="https://michaelburke.co.za/physical-ai">a textbook on physical AI and intelligent robotics.</a> 
+## Online Textbook 
+<p>I have started writing <a href="https://michaelburke.co.za/physical-ai"> some notes on intelligent robotics.</a> 
 
-In time, I hope this will be a rigorous bridge between classical and modern robotics, and reflect the thesis in <a href="https://github.com/mgb45/mgb45.github.io/blob/main/_data/Control_as_inference.pdf">our lab manifesto</a>.
+These notes may turn into an online textbook that acts as a bridge between classical and modern robotics, and reflect the thesis in <a href="https://github.com/mgb45/mgb45.github.io/blob/main/_data/Control_as_inference.pdf">our lab manifesto</a>, should I ever find the time.
 </p>
 
 ## Join us
